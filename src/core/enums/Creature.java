@@ -185,7 +185,18 @@ public enum Creature {
 	JUGGERNAUT("Juggernaut", "Juggernauts", 0xB9000000),
 	KOBOLD("Kobold", "Kobolds", 0xBA000000),
 	KOBOLD_FOREMAN("Kobold Foreman", "Kobold Foremen", 0xBB000000),
-	MOUNTAIN_RAM("Mountain Ram", "Mountain Rams", 0xB9000000),
+	MOUNTAIN_RAM("Mountain Ram", "Mountain Rams", 0xBC000000),
+	ARGALI("Argali", "Argali", 0xBD000000),
+	SNOW_ELF("Snow Elf", "Snow Elves", 0xBE000000),
+	STEEL_ELF("Steel Elf", "Steel Elves", 0xBF000000),
+	YETI("Yeti", "Yetis", 0xC0000000),
+	YETI_RUNEMASTER("Yeti Runemaster", "Yeti Runemasters", 0xC1000000),
+	SHAMAN("Shaman", "Shamans", 0xC2000000),
+	GREAT_SHAMAN("Great Shaman", "Great Shamans", 0xC3000000),
+	MAMMOTH("Mammoth", "Mammoths", 0xC4000000),
+	WAR_MAMMOTH("War Mammoth", "War Mammoths", 0xC5000000),
+	JOTUNN("Jotunn", "Jotunns", 0xC6000000),
+	JOTUNN_WARLORD("Jotunn Warlord", "Jotunns Warlords", 0xC7000000),
 	DEBUG("DEBUG", "DEBUG", 0xDEADBEEF);
 
 	private String name, pluralName;
