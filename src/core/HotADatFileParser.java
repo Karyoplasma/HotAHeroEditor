@@ -3,6 +3,7 @@ package core;
 import java.io.IOException;
 import java.nio.MappedByteBuffer;
 import java.nio.channels.FileChannel;
+import java.nio.charset.Charset;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
 import java.util.Arrays;
@@ -26,7 +27,8 @@ public class HotADatFileParser {
 			byte[] data = new byte[(int) hotaChannel.size()];
 			byte[] searchBytes = new byte[] { 0x00, 0x00, 0x00, 0x01, 0x5C, 0x00, 0x00, 0x00 };
 			buffer.get(data);
-			String fileContent = new String(data);
+			Charset win1252 = Charset.forName("windows-1252");
+			String fileContent = new String(data, win1252);
 			for (int heroIndex = 156; heroIndex < 1000; heroIndex++) {
 				String search = String.format("hero%d", heroIndex);
 				int position = fileContent.indexOf(search);

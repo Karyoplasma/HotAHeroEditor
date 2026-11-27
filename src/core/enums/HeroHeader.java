@@ -198,7 +198,24 @@ public enum HeroHeader {
 	EANSWYTHE("Eanswythe", 0x9079, 0x9015),
 	FREDERICK("Frederick", 0x936B, 0x9307),
 	TAVIN("Tavin", 0x9610, 0x95AC),
-	MURDOCH("Murdoch", 0x986F, 0x980B);
+	MURDOCH("Murdoch", 0x986F, 0x980B),
+	DHUIN("Dhuin", 0xDEAD, 0xBEEF),
+	OIDANA("Oidana", 0xDEAD, 0xBEEF),
+	NEIA("Neia", 0xDEAD, 0xBEEF),
+	EIKTHURN("Eikthurn", 0xDEAD, 0xBEEF),
+	CREYLE("Creyle", 0xDEAD, 0xBEEF),
+	SPADUM("Spadum", 0xDEAD, 0xBEEF),
+	KYNR("Kynr", 0xDEAD, 0xBEEF),
+	ERGON("Ergon", 0xDEAD, 0xBEEF),
+	KRIV("Kriv", 0xDEAD, 0xBEEF),
+	GLACIUS("Glacius", 0xDEAD, 0xBEEF),
+	SIAL("Sial", 0xDEAD, 0xBEEF),
+	DALTON("Dalton", 0xDEAD, 0xBEEF),
+	BIARMA("Biarma", 0xDEAD, 0xBEEF),
+	AKKA("Akka", 0xDEAD, 0xBEEF),
+	VEHR("Vehr", 0xDEAD, 0xBEEF),
+	ALLORA("Allora", 0xDEAD, 0xBEEF),
+	HAUGIR("Haugir", 0xDEAD, 0xBEEF);
 	
 	private final String name;
 	private long specialtyOffset, dataOffset;

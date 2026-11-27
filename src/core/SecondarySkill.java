@@ -23,7 +23,7 @@ public class SecondarySkill {
 
 	@Override
 	public String toString() {
-		if (this.getTrait().equals(HeroTrait.NONE)) {
+		if (this.getTrait() == HeroTrait.NONE) {
 			return "None";
 		}
 		return String.format("%s %s", this.level, this.getTrait());

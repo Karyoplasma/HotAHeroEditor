@@ -30,7 +30,8 @@ public enum HeroTrait {
 	RESISTANCE("Resistance", 0x1A000000),
 	FIRST_AID("First Aid", 0x1B000000),
 	INTERFERENCE("Interference", 0x1C000000),
-	NONE("None", 0xFFFFFFFF),
+	RUNES("Runes", 0x1D000000),
+	NONE("None", 0xFFFFFFFF),	
 	DEBUG("DEBUG", 0xDEADBEEF);
 
 	private String name;

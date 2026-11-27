@@ -146,6 +146,9 @@ public class Hero {
 	}
 
 	public boolean isChanged(Hero originalHero) {
+		if (originalHero == null) {
+			return false;
+		}
 		if (!this.getSpecialty().equals(originalHero.getSpecialty())) {
 			return true;
 		}

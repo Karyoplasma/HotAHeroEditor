@@ -183,6 +183,9 @@ public enum Creature {
 	CRIMSON_COUATL("Crimson Couatl", "Crimson Couatls", 0xB7000000),
 	DREADNOUGHT("Dreadnought", "Dreadnoughts", 0xB8000000),
 	JUGGERNAUT("Juggernaut", "Juggernauts", 0xB9000000),
+	KOBOLD("Kobold", "Kobolds", 0xBA000000),
+	KOBOLD_FOREMAN("Kobold Foreman", "Kobold Foremen", 0xBB000000),
+	MOUNTAIN_RAM("Mountain Ram", "Mountain Rams", 0xB9000000),
 	DEBUG("DEBUG", "DEBUG", 0xDEADBEEF);
 
 	private String name, pluralName;
